@@ -1,14 +1,14 @@
-*{
+/* *{
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-        }
+        } */
 
 .container{
   display: flex;
   flex-direction: row;
   height: 100vh;
-  width: 100wh;
+  width: 100vw;
   font-size: 25px;
 
 }
@@ -45,7 +45,7 @@
 .article{
   background-color: rgb(255, 255, 255);
   padding: 20px;
-  height: 60vw;
+  height: 60vh;
   width: 60vw;
 }
 

@@ -1,8 +1,8 @@
-*{
+/* *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
- }
+ } */
 
 .flex-container {
   display: flex;
@@ -13,45 +13,50 @@
   width: 100vw;
 }
 
-.box-1 {
+.box-11 {
   display: flex;
   justify-content: center;
+  order: 5;
   align-items: center;
   background: rgb(250,160,0);
   width: 20vw;
   color: white;
 }
 
-.box-2 {
+.box-21 {
   display: flex;
   justify-content: center;
+  order: 3;
   align-items: center;
   background-color: rgb(223,72,0);
   width: 20vw;
   color: white;
 }
 
-.box-3 {
+.box-31 {
   display: flex;
   justify-content: center;
+  order: 1;
   align-items: center;
   background-color: rgb(204,19,21);
   width: 20vw;
   color: white;
 }
 
-.box-4 {
+.box-41 {
   display: flex;
   justify-content: center;
+  order: 4;
   align-items: center;
   background-color: rgb(188,193,198);
   width: 20vw;
   color: white;
 }
 
-.box-5 {
+.box-51 {
   display: flex;
   justify-content: center;
+  order: 2;
   align-items: center;
   background-color: rgb(126,138,140);
   width: 20vw;

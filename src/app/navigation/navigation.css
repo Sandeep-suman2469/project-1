@@ -1,0 +1,27 @@
+
+.head{
+  display: flex;
+  flex-direction: row;
+  height: 55px;
+  width: 100vw;
+  justify-content: center;
+  align-items: center;
+  
+  background-color: greenyellow;
+}
+
+
+
+
+
+
+.btn{
+
+  height: 25px;
+  background: red;
+  color: white;
+  border-radius: 9px;
+  margin: 10px;
+  cursor: pointer;
+  
+}
